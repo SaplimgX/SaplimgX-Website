@@ -1,0 +1,36 @@
+{
+    "nav": {
+        "home": "Home",
+        "minecraft": "Minecraft",
+        "about": "Over mij",
+        "login": "Inloggen"
+    },
+    "home": {
+        "welcome": "Welkom bij SaplimgX",
+        "subtitle": "Gaming, Minecraft & meer.",
+        "description": "Ontdek mijn favoriete Minecraft-mods, resourcepacks, shaders en andere gaming-content.",
+        "explore": "Ontdek Minecraft"
+    },
+    "minecraft": {
+        "title": "Mods & Packs",
+        "description": "Ontdek mijn favoriete Minecraft-content.",
+        "mods": "Mods",
+        "resourcepacks": "Resourcepacks",
+        "shaders": "Shaders",
+        "search": "Zoeken...",
+        "viewModrinth": "Bekijk op Modrinth"
+    },
+    "about": {
+        "title": "Over mij"
+    },
+    "admin": {
+        "login": "Admin inloggen"
+    },
+    "footer": {
+        "rights": "Alle rechten voorbehouden."
+    },
+    "notFound": {
+        "title": "Pagina niet gevonden",
+        "back": "Terug naar home"
+    }
+}

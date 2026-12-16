@@ -1,0 +1,36 @@
+{
+    "nav": {
+        "home": "Home",
+        "minecraft": "Minecraft",
+        "about": "About me",
+        "login": "Login"
+    },
+    "home": {
+        "welcome": "Welcome to SaplimgX",
+        "subtitle": "Gaming, Minecraft & more.",
+        "description": "Discover my favourite Minecraft mods, resource packs, shaders and other gaming content.",
+        "explore": "Explore Minecraft"
+    },
+    "minecraft": {
+        "title": "Mods & Packs",
+        "description": "Discover my favourite Minecraft content.",
+        "mods": "Mods",
+        "resourcepacks": "Resource Packs",
+        "shaders": "Shaders",
+        "search": "Search...",
+        "viewModrinth": "View on Modrinth"
+    },
+    "about": {
+        "title": "About me"
+    },
+    "admin": {
+        "login": "Admin login"
+    },
+    "footer": {
+        "rights": "All rights reserved."
+    },
+    "notFound": {
+        "title": "Page not found",
+        "back": "Back to home"
+    }
+}
